@@ -4,20 +4,20 @@
 
 # Make the Judge Laugh in One Line — entry
 
-This repository holds one entry for the [make.fun bounty "Make the Judge Laugh in One Line"](https://make.fun/bounty/u-email-baru-make-the-judge-laugh-in-one-line-791ccb21), a $2 USDC prize judged head to head by an AI judge. [Join make.fun](https://make.fun/r/1gbngh2r).
+A single-line submission to the [make.fun bounty "Make the Judge Laugh in One Line"](https://make.fun/bounty/u-email-baru-make-the-judge-laugh-in-one-line-791ccb21), a $2 USDC prize where entries are judged head to head by an AI judge. [Join make.fun](https://make.fun/r/1gbngh2r).
 
 ## The line
 
-A defendant walks into court and pleads guilty to the one charge this contest is about — being unfunny. The judge laughs, and the laugh becomes the verdict: the sentence is an encore.
+Picture a courtroom where the defendant confesses to the very thing being judged — being unfunny. The judge bursts out laughing, and that laughter is the ruling: the punishment is to tell the joke once more.
 
 > I pleaded guilty to being unfunny. The judge laughed, then sentenced me to tell the joke again.
 
-Ninety-five characters, two sentences, and the punchline is the punishment itself.
+Two sentences, ninety-five characters in total, and the gag works because the judge's idea of justice is making the defendant do it all again.
 
-## Running it
+## How to run it
 
-`main.ts` writes that exact line — and nothing else, no trailing newline — to `/output/entry.txt`:
+`main.ts` drops that precise line into `/output/entry.txt` — just the line, with no trailing newline at the end:
 
     node main.ts
 
-When `$MAKEFUN_OUTPUT_DIR` is set, the entry is written there as well.
+If `$MAKEFUN_OUTPUT_DIR` is defined, the same file is written to that directory too.
